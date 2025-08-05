@@ -1,0 +1,558 @@
+[
+  {
+    "Text": "Whats your favorite way to spend a Sunday afternoon?",
+    "Answers": [
+      {
+        "AnswerText": "Playing basketball with friends",
+        "Hobby": "Sports"
+      },
+      {
+        "AnswerText": "Volunteering at an animal shelter",
+        "Hobby": "Animals"
+      },
+      {
+        "AnswerText": "Watching the latest blockbuster",
+        "Hobby": "Movies"
+      },
+      {
+        "AnswerText": "Curling up with a new novel",
+        "Hobby": "Books"
+      },
+      {
+        "AnswerText": "Cooking for my family",
+        "Hobby": "Cooking"
+      },
+      {
+        "AnswerText": "Listening to my favourite playlist",
+        "Hobby": "Music"
+      }
+    ]
+  },
+  {
+    "Text": "Which activity sounds most fun for a weekend night?",
+    "Answers": [
+      {
+        "AnswerText": "Going to a gaming tournament",
+        "Hobby": "Gaming"
+      },
+      {
+        "AnswerText": "Dancing all night at a party",
+        "Hobby": "Party"
+      },
+      {
+        "AnswerText": "Detailing and tuning my car",
+        "Hobby": "Cars"
+      },
+      {
+        "AnswerText": "Planning my next travel adventure",
+        "Hobby": "Traveling"
+      },
+      {
+        "AnswerText": "Music festival of my favourite artist",
+        "Hobby": "Music"
+      },
+      {
+        "AnswerText": "Shopping spree",
+        "Hobby": "Fashion"
+      }
+    ]
+  },
+  {
+    "Text": "What kind of books do you enjoy reading?",
+    "Answers": [
+      {
+        "AnswerText": "Sports biographies",
+        "Hobby": "Sports"
+      },
+      {
+        "AnswerText": "Culinary books",
+        "Hobby": "Cooking"
+      },
+      {
+        "AnswerText": "Photography or art books",
+        "Hobby": "Art"
+      },
+      {
+        "AnswerText": "Science fiction and fantasy",
+        "Hobby": "Books"
+      },
+      {
+        "AnswerText": "I dont read, but I do other things...",
+        "Hobby": "Neutral"
+      }
+    ]
+  },
+  {
+    "Text": "If you had a free afternoon, what would you do?",
+    "Answers": [
+      {
+        "AnswerText": "Go for a long hike or bike ride",
+        "Hobby": "Sports"
+      },
+      {
+        "AnswerText": "Bake or cook something delicious",
+        "Hobby": "Cooking"
+      },
+      {
+        "AnswerText": "Paint or draw, probably",
+        "Hobby": "Art"
+      },
+      {
+        "AnswerText": "Binge-watch a new TV series",
+        "Hobby": "Movies"
+      },
+      {
+        "AnswerText": "Play a challenging video game",
+        "Hobby": "Gaming"
+      },
+      {
+        "AnswerText": "Listen to the music all afternoon",
+        "Hobby": "Music"
+      }
+    ]
+  },
+  {
+    "Text": "Which of these best describes your ideal car?",
+    "Answers": [
+      {
+        "AnswerText": "A sporty coupe",
+        "Hobby": "Cars"
+      },
+      {
+        "AnswerText": "A van",
+        "Hobby": "Traveling"
+      },
+      {
+        "AnswerText": "A classic vintage car",
+        "Hobby": "Cars"
+      },
+      {
+        "AnswerText": "Something fancy",
+        "Hobby": "Fashion"
+      }
+    ]
+  },
+  {
+    "Text": "How do you usually prepare for a big night out?",
+    "Answers": [
+      {
+        "AnswerText": "Just being excited about the party",
+        "Hobby": "Party"
+      },
+      {
+        "AnswerText": "If it means a gaming marathon...",
+        "Hobby": "Gaming"
+      },
+      {
+        "AnswerText": "Finding the perfect outfit",
+        "Hobby": "Fashion"
+      },
+      {
+        "AnswerText": "Trying to talk myself out of it",
+        "Hobby": "Neutral"
+      },
+      {
+        "AnswerText": "Finding the perfect playlist",
+        "Hobby": "Music"
+      }
+    ]
+  },
+  {
+    "Text": "What kind of pets do you prefer?",
+    "Answers": [
+      {
+        "AnswerText": "Dogs",
+        "Hobby": "Animals"
+      },
+      {
+        "AnswerText": "Cats",
+        "Hobby": "Animals"
+      },
+      {
+        "AnswerText": "Birds or small animals",
+        "Hobby": "Animals"
+      },
+      {
+        "AnswerText": "No pets for me",
+        "Hobby": "Neutral"
+      }
+    ]
+  },
+  {
+    "Text": "Whats your go-to activity when stressed?",
+    "Answers": [
+      {
+        "AnswerText": "Playing sports to clear my mind",
+        "Hobby": "Sports"
+      },
+      {
+        "AnswerText": "Reading a calming book",
+        "Hobby": "Books"
+      },
+      {
+        "AnswerText": "Watching a comedy movie",
+        "Hobby": "Movies"
+      },
+      {
+        "AnswerText": "Playing video games",
+        "Hobby": "Gaming"
+      },
+      {
+        "AnswerText": "Cuddling with my pet",
+        "Hobby": "Animals"
+      },
+      {
+        "AnswerText": "Listening to the music, of course",
+        "Hobby": "Music"
+      },
+      {
+        "AnswerText": "I've never been stressed in my life...",
+        "Hobby": "Neutral"
+      }
+    ]
+  },
+  {
+    "Text": "Which type of vacation do you prefer?",
+    "Answers": [
+      {
+        "AnswerText": "Adventure sports and hiking",
+        "Hobby": "Sports"
+      },
+      {
+        "AnswerText": "Discovering the local cuisine",
+        "Hobby": "Cooking"
+      },
+      {
+        "AnswerText": "City trips to explore museums",
+        "Hobby": "Art"
+      },
+      {
+        "AnswerText": "Relaxing on a beach with a good book",
+        "Hobby": "Books"
+      },
+      {
+        "AnswerText": "Music festival",
+        "Hobby": "Music"
+      },
+      {
+        "AnswerText": "Safari or a zoo",
+        "Hobby": "Animals"
+      }
+    ]
+  },
+  {
+    "Text": "What kind of events do you enjoy attending?",
+    "Answers": [
+      {
+        "AnswerText": "Sports games and tournaments",
+        "Hobby": "Sports"
+      },
+      {
+        "AnswerText": "Pet shows or animal expos",
+        "Hobby": "Animals"
+      },
+      {
+        "AnswerText": "Film festivals or movie premieres",
+        "Hobby": "Movies"
+      },
+      {
+        "AnswerText": "Book signings and literary talks",
+        "Hobby": "Books"
+      },
+      {
+        "AnswerText": "Fashion shows",
+        "Hobby": "Fashion"
+      },
+      {
+        "AnswerText": "Wine degustations",
+        "Hobby": "Cooking"
+      }
+    ]
+  },
+  {
+    "Text": "You find yourself with a free hour at home. What do you reach for?",
+    "Answers": [
+      {
+        "AnswerText": "My sketchbook",
+        "Hobby": "Art"
+      },
+      {
+        "AnswerText": "A cookbook",
+        "Hobby": "Cooking"
+      },
+      {
+        "AnswerText": "A playlist and headphones",
+        "Hobby": "Music"
+      },
+      {
+        "AnswerText": "My pet",
+        "Hobby": "Animals"
+      },
+      {
+        "AnswerText": "Just scrolling social media",
+        "Hobby": "Neutral"
+      }
+    ]
+  },
+  {
+    "Text": "How do you usually express your creativity?",
+    "Answers": [
+      {
+        "AnswerText": "Through painting or drawing",
+        "Hobby": "Art"
+      },
+      {
+        "AnswerText": "Designing my outfits",
+        "Hobby": "Fashion"
+      },
+      {
+        "AnswerText": "Writing or composing music",
+        "Hobby": "Music"
+      },
+      {
+        "AnswerText": "Trying new recipes",
+        "Hobby": "Cooking"
+      },
+      {
+        "AnswerText": "Anything that feels right at that moment",
+        "Hobby": "Neutral"
+      }
+    ]
+  },
+  {
+    "Text": "What kind of videos dominate your watch history?",
+    "Answers": [
+      {
+        "AnswerText": "Recipe tutorials",
+        "Hobby": "Cooking"
+      },
+      {
+        "AnswerText": "Music clips",
+        "Hobby": "Music"
+      },
+      {
+        "AnswerText": "Fashion hauls and tips",
+        "Hobby": "Fashion"
+      },
+      {
+        "AnswerText": "Short documentaries",
+        "Hobby": "Movies"
+      },
+      {
+        "AnswerText": "Random funny clips",
+        "Hobby": "Neutral"
+      }
+    ]
+  },
+  {
+    "Text": "If someone asks you to help plan a party, what do you do?",
+    "Answers": [
+      {
+        "AnswerText": "Offer to prepare snacks or drinks",
+        "Hobby": "Cooking"
+      },
+      {
+        "AnswerText": "Propose the party playlist",
+        "Hobby": "Music"
+      },
+      {
+        "AnswerText": "Design the theme and look",
+        "Hobby": "Art"
+      },
+      {
+        "AnswerText": "Suggest fun games or trivia",
+        "Hobby": "Gaming"
+      },
+      {
+        "AnswerText": "Suggest a dress code",
+        "Hobby": "Fashion"
+      },
+      {
+        "AnswerText": "Invite all the people I know",
+        "Hobby": "Party"
+      }
+    ]
+  },
+  {
+    "Text": "Pick your ideal Saturday morning ritual.",
+    "Answers": [
+      {
+        "AnswerText": "Baking pastries and drinking tea",
+        "Hobby": "Cooking"
+      },
+      {
+        "AnswerText": "Listening to vinyl records",
+        "Hobby": "Music"
+      },
+      {
+        "AnswerText": "Sketching while the sun rises",
+        "Hobby": "Art"
+      },
+      {
+        "AnswerText": "Walking my dog in a park",
+        "Hobby": "Animals"
+      },
+      {
+        "AnswerText": "Getting sober after a party",
+        "Hobby": "Party"
+      },
+      {
+        "AnswerText": "I would be already on a trip somewhere",
+        "Hobby": "Traveling"
+      },
+      {
+        "AnswerText": "Catching up on YouTube",
+        "Hobby": "Neutral"
+      }
+    ]
+  },
+  {
+    "Text": "Which of these hobbies would you like to learn?",
+    "Answers": [
+      {
+        "AnswerText": "Playing a musical instrument",
+        "Hobby": "Music"
+      },
+      {
+        "AnswerText": "Making handmade crafts",
+        "Hobby": "Art"
+      },
+      {
+        "AnswerText": "Creating my own recipes",
+        "Hobby": "Cooking"
+      },
+      {
+        "AnswerText": "Designing clothes",
+        "Hobby": "Fashion"
+      },
+      {
+        "AnswerText": "Code games",
+        "Hobby": "Gaming"
+      },
+      {
+        "AnswerText": "New foreign language",
+        "Hobby": "Traveling"
+      }
+    ]
+  },
+  {
+    "Text": "Your friends describe your style as...",
+    "Answers": [
+      {
+        "AnswerText": "Trendy and bold",
+        "Hobby": "Fashion"
+      },
+      {
+        "AnswerText": "Colorful and artsy",
+        "Hobby": "Art"
+      },
+      {
+        "AnswerText": "Relaxed and functional",
+        "Hobby": "Neutral"
+      },
+      {
+        "AnswerText": "Inspired by music icons",
+        "Hobby": "Music"
+      },
+      {
+        "AnswerText": "Nerd-y and casual",
+        "Hobby": "Gaming"
+      },
+      {
+        "AnswerText": "Boho or hipster",
+        "Hobby": "Traveling"
+      }
+    ]
+  },
+  {
+    "Text": "Which magazine section would you flip to first?",
+    "Answers": [
+      {
+        "AnswerText": "Food and recipes",
+        "Hobby": "Cooking"
+      },
+      {
+        "AnswerText": "Album reviews",
+        "Hobby": "Music"
+      },
+      {
+        "AnswerText": "Street style",
+        "Hobby": "Fashion"
+      },
+      {
+        "AnswerText": "DIY and crafts",
+        "Hobby": "Art"
+      },
+      {
+        "AnswerText": "Animal magazines",
+        "Hobby": "Animals"
+      },
+      {
+        "AnswerText": "Cars magazines",
+        "Hobby": "Cars"
+      },
+      {
+        "AnswerText": "New destinations & explorations",
+        "Hobby": "Traveling"
+      }
+    ]
+  },
+  {
+    "Text": "At a music festival, what would you enjoy most?",
+    "Answers": [
+      {
+        "AnswerText": "Discovering new bands",
+        "Hobby": "Music"
+      },
+      {
+        "AnswerText": "Trying unique food stands",
+        "Hobby": "Cooking"
+      },
+      {
+        "AnswerText": "Taking aesthetic photos",
+        "Hobby": "Art"
+      },
+      {
+        "AnswerText": "Checking out fashion trends",
+        "Hobby": "Fashion"
+      },
+      {
+        "AnswerText": "I would be just chilling somewhere...",
+        "Hobby": "Neutral"
+      }
+    ]
+  },
+  {
+    "Text": "If you had to take a class for fun, what would you pick?",
+    "Answers": [
+      {
+        "AnswerText": "Sewing basics",
+        "Hobby": "Fashion"
+      },
+      {
+        "AnswerText": "Watercolor painting",
+        "Hobby": "Art"
+      },
+      {
+        "AnswerText": "Guitar for beginners",
+        "Hobby": "Music"
+      },
+      {
+        "AnswerText": "Baking pastries 101",
+        "Hobby": "Cooking"
+      },
+      {
+        "AnswerText": "Survival in nature",
+        "Hobby": "Traveling"
+      },
+      {
+        "AnswerText": "How to repair your car cheaper",
+        "Hobby": "Cars"
+      },
+      {
+        "AnswerText": "Anything my signifact other would like...",
+        "Hobby": "Neutral"
+      }
+    ]
+  }
+]
